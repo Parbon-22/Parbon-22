@@ -7,6 +7,7 @@ University of Asia Pacific, Dhaka, Bangladesh</p>
 <img src="https://img.shields.io/badge/Major-Structural_Engineering-2f4858?style=flat-square" alt="Major: Structural Engineering">
 <img src="https://img.shields.io/badge/Minor-Environmental_%26_Water-33658a?style=flat-square" alt="Minor: Environmental and Water Resource">
 <img src="https://img.shields.io/badge/President-ACI_UAP_Student_Chapter-f6ae2d?style=flat-square" alt="President, ACI UAP Student Chapter">
+<a href="https://orcid.org/0009-0000-3729-4645"><img src="https://img.shields.io/badge/ORCID-0009--0000--3729--4645-a6ce39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID: 0009-0000-3729-4645"></a>
 </p>
 
 <p align="center"><img src="photo.jpg" width="320" alt="Parbon"></p>
